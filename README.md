@@ -1,4 +1,4 @@
-# MCSoundsExtractor
+# Minecraft-SoundsExtractor
 
 ## 使用方法
 
